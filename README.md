@@ -44,3 +44,10 @@ All commands are run from the root of the project, from a terminal:
 ## 👀 Want to learn more?
 
 Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+
+## Website inspiration
+[Website inspiration reddit post](https://www.reddit.com/r/webdev/comments/14vrsqk/where_do_you_find_good_web_design_inspiration/)
+[N47 Website](https://www.n47.com/?ref=land-book.com)
+[Philip Malan - Really like his logo](https://www.philipmalan.dk/?ref=land-book.com)
+[Fairchild - Clean website, good idea with smaller fonts](https://chrisfairchild.co/?ref=land-book.com)
+
